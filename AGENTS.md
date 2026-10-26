@@ -733,6 +733,28 @@ ssh -t <host> 'NO_SSH_TMUX=1 bash -l'
 This keeps local terminals independent while remote SSH logins always return to
 the same session.
 
+On Linux, `30-tmux.sh` skips auto-start when the calling shell has
+`NoNewPrivs=1`, and skips attaching to an existing server with that flag. This
+prevents a server started inside a sandbox from disabling `sudo` in every
+subsequent tmux pane, including panes opened from unrestricted Alacritty
+windows. The check is a no-op on macOS. On 2026-10-26 the affected server was
+found in `app-com.anthropic.Claude-7718.scope`, while Niri and Alacritty had
+`NoNewPrivs=0`.
+
+An existing process cannot clear `NoNewPrivs`; keep its sessions open until
+their work is saved. While a restricted server exists, new terminals opened
+with `Mod+T` stay outside tmux and can use `sudo`. After all old sessions exit,
+the next unrestricted terminal can start a clean server automatically. For a
+manual clean terminal, launch this through Niri:
+
+```bash
+niri msg action spawn -- alacritty -e env NO_AUTO_TMUX=1 bash
+```
+
+Running `NO_AUTO_TMUX=1 bash` inside an already restricted pane does not clear
+the flag. Check it with `grep '^NoNewPrivs:' /proc/$$/status`; do not kill a
+tmux server with unsaved work just to clear this condition.
+
 The tmux configuration lives in `~/.tmux.conf`. It keeps
 `default-terminal` on `tmux-256color` and enables RGB/truecolor for
 `xterm-256color`, `alacritty`, and `xterm-kitty` clients. If Starship colors look
