@@ -18,7 +18,7 @@ end = [
 
     [[bar.default.capsule_group]]
     enabled = true
-    fill = "surface_variant"
+    fill = "surface_container"
     id = "g1"
     members = [ "cpu", "ram", "summary" ]
     opacity = 1.0
