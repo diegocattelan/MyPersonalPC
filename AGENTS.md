@@ -713,8 +713,8 @@ different host explicitly for that shell session.
 
 Tmux auto-start is handled by `~/.bashrc.d/30-tmux.sh`, not by Alacritty.
 Alacritty launches the normal user shell, then the shell initialisation decides
-whether to enter tmux. Local interactive terminal shells run `tmux new-session`,
-so each local terminal gets an independent tmux session.
+whether to enter tmux. Auto-start is disabled for local terminals: `Mod+T`
+opens a normal Bash shell. Start tmux manually with `tmux` when needed.
 
 Interactive SSH logins attach to one persistent tmux session named `ssh` with
 `tmux new-session -A -s ssh`. The script only runs for interactive terminal
@@ -730,8 +730,8 @@ For an SSH one-off bypass, use:
 ssh -t <host> 'NO_SSH_TMUX=1 bash -l'
 ```
 
-This keeps local terminals independent while remote SSH logins always return to
-the same session.
+This keeps local terminals outside tmux while remote SSH logins return to the
+same session unless explicitly bypassed.
 
 On Linux, `30-tmux.sh` skips auto-start when the calling shell has
 `NoNewPrivs=1`, and skips attaching to an existing server with that flag. This
@@ -742,10 +742,10 @@ found in `app-com.anthropic.Claude-7718.scope`, while Niri and Alacritty had
 `NoNewPrivs=0`.
 
 An existing process cannot clear `NoNewPrivs`; keep its sessions open until
-their work is saved. While a restricted server exists, new terminals opened
-with `Mod+T` stay outside tmux and can use `sudo`. After all old sessions exit,
-the next unrestricted terminal can start a clean server automatically. For a
-manual clean terminal, launch this through Niri:
+their work is saved. New local terminals opened with `Mod+T` stay outside tmux
+and can use `sudo`. After all old sessions exit, run `tmux` from an unrestricted
+terminal to start a clean server. For an explicit clean terminal, launch this
+through Niri:
 
 ```bash
 niri msg action spawn -- alacritty -e env NO_AUTO_TMUX=1 bash
