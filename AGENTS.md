@@ -795,6 +795,39 @@ Chezmoi recompiles it into `~/.terminfo` through:
 
 Verify with `infocmp xterm-kitty` and `TERM=xterm-kitty tput colors`.
 
+## Docker Engine Without Docker Desktop
+
+Docker Desktop was uninstalled on 2026-12-02. Keep the system Docker Engine
+(`docker.service`) and the independent `docker-compose` and `docker-buildx`
+packages. Desktop previously provided those CLI plugins itself, so removing it
+without installing the standalone packages would break Compose and Buildx.
+The active context is `default`, using `unix:///var/run/docker.sock`; the
+`desktop-linux` context and the Docker Desktop user autostart service were
+removed. Do not reinstall or autostart Docker Desktop as part of routine Docker
+maintenance.
+
+The obsolete `credsStore: desktop` setting was removed from
+`~/.docker/config.json`, along with the dangling Desktop CLI plugin links.
+Docker CLI authentication/configuration, contexts, and their backups stay local;
+do not add them to chezmoi because they can contain credentials. The pre-removal
+CLI configuration, exported Desktop context, and obsolete plugin links are in:
+
+```text
+~/.local/share/docker-desktop-uninstall-backups/20261202-221244
+```
+
+Desktop's VM data at `~/.docker/desktop` (about 132 GiB at removal time) and its
+GUI state at `~/.config/Docker Desktop` were retained. Desktop had 20 images and
+no containers; the system Engine separately had 14 containers, 12 running, and
+9 images. Uninstalling Desktop did not remove or restart those Engine containers.
+Deleting the retained Desktop data requires a separate explicit request.
+
+The Desktop-only `kubernetes.docker.internal` block was removed from
+`/etc/hosts`, backed up as `/etc/hosts.pre-docker-desktop-uninstall-20261202-221244`.
+The dangling `/usr/local/bin/compose-bridge` symlink was also removed.
+Verify with `docker context ls`, `docker info`, `docker compose version`,
+`docker buildx ls`, and `systemctl is-active docker.service`.
+
 ## Libvirt Windows VM / Docker Networking
 
 The Windows 11 libvirt VM is defined in the system libvirt instance, not the
