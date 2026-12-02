@@ -16,8 +16,11 @@
     }
 
     debug {
-        // Prefer the NVIDIA render node for smoother external HDMI output.
-        render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"
+        // Render on Intel for the internal eDP panel (avoids cross-GPU copies).
+        // Changing the render GPU requires logging out and back in.
+        render-drm-device "/dev/dri/by-path/pci-0000:00:02.0-render"
+        // Previous external-HDMI workaround: use NVIDIA instead of Intel.
+        // render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"
 
         // Allows notification actions and window activation from Noctalia.
         honor-xdg-activation-with-invalid-serial

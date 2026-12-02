@@ -204,17 +204,31 @@ version mismatch before rebooting, it usually means the userspace NVIDIA package
 has changed while the currently loaded kernel module is still from the previous
 boot.
 
-Niri has previously rendered on the Intel render node while presenting the
-external HDMI output through NVIDIA, which can trigger vblank warnings and
-stutter on the external monitor. Use the stable NVIDIA by-path symlink in
-`~/.config/niri/cfg/misc.kdl` instead of hardcoding a `renderD*` number, because
-those numbers can change across boots:
+On 2026-12-02, Chrome fluidity was investigated while only the internal eDP
+panel was active at 2560x1600, 240 Hz and scale 1.25. Chrome was already using
+native Wayland and NVIDIA, and Niri was forced onto NVIDIA even though eDP is
+connected to Intel. To test avoiding that cross-GPU display path, the configured
+render device in `~/.config/niri/cfg/misc.kdl` was changed to Intel:
 
 ```kdl
 debug {
-    render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"
+    render-drm-device "/dev/dri/by-path/pci-0000:00:02.0-render"
 }
 ```
+
+Changing this option requires a full Niri session restart (logout/login); a
+config reload does not switch the active rendering device. At the time of this
+change, activation and the performance comparison were pending the next login;
+do not treat the suspected cause or the improvement as verified.
+
+Niri has previously rendered on Intel while presenting external HDMI through
+NVIDIA, which triggered vblank warnings and stutter on the external monitor.
+The previous workaround remains as a commented alternative in `misc.kdl`:
+`render-drm-device "/dev/dri/by-path/pci-0000:01:00.0-render"`. If returning to
+HDMI-focused use, evaluate that alternative again. Only one render-device
+override should be active. Keep stable PCI by-path symlinks rather than
+hardcoding `renderD*` numbers, which can change across boots. This configuration
+does not switch render GPUs automatically when a monitor is connected.
 
 ### Keybind Grammar
 
