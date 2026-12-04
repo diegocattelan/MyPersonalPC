@@ -145,6 +145,10 @@ relevant file there:
 
 ### Input Behavior
 
+`focus-follows-mouse` is commented out in `~/.config/niri/cfg/input.kdl`.
+Moving the pointer does not change window focus or scroll to another column;
+use a click, keyboard shortcuts, or the configured mouse gestures instead.
+
 The touchpad is configured in `~/.config/niri/cfg/input.kdl` with
 `disabled-on-external-mouse`, so niri/libinput suppresses touchpad events while
 an external mouse is connected. Keep this in the `touchpad` block rather than

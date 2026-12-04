@@ -23,6 +23,6 @@ input {
         //accel-speed 0.0
     }
 
-    focus-follows-mouse // Automatically focus windows under the mouse pointer
+    // focus-follows-mouse // Disabled: pointer movement must not change focus or scroll columns
     workspace-auto-back-and-forth // Enable workspace back & forth switching
 }
