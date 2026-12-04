@@ -1,0 +1,19 @@
+# MX Master 4: hold the haptic thumb panel, move, then release.
+# Execute Niri actions directly so this also works with Wayland and the
+# minimal IntelliJ keyboard profile, without synthesizing keyboard input.
+- Device: MX Master 4
+- Rule:
+  - MouseGesture: [Haptic]
+  - Execute: [niri, msg, action, toggle-overview]
+- Rule:
+  - MouseGesture: [Haptic, Mouse Left]
+  - Execute: [niri, msg, action, focus-column-left]
+- Rule:
+  - MouseGesture: [Haptic, Mouse Right]
+  - Execute: [niri, msg, action, focus-column-right]
+- Rule:
+  - MouseGesture: [Haptic, Mouse Up]
+  - Execute: [niri, msg, action, focus-workspace-up]
+- Rule:
+  - MouseGesture: [Haptic, Mouse Down]
+  - Execute: [niri, msg, action, focus-workspace-down]

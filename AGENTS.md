@@ -155,6 +155,38 @@ layouts `it,us`. Use `Mod+Space` to switch between the Italian layout and the
 English US layout. Caps Lock is configured as the Compose key with
 `compose:caps`.
 
+### Logitech MX Master 4
+
+The MX Master 4 is configured through the Arch `solaar` package (1.1.20 at
+setup time), which also provides the udev permissions for Logitech HID devices.
+Install it with `sudo pacman -S --needed solaar` on a new Arch/CachyOS host.
+Niri starts `solaar --window=hide` from `cfg/autostart.kdl`; keep one Solaar
+instance running to restore settings after reconnects and process gestures.
+Do not run logiops/logid alongside it.
+
+The managed files are `~/.config/solaar/config.yaml` (device settings) and
+`~/.config/solaar/rules.yaml` (Niri actions). The current device is connected
+over Bluetooth, with product ID `046d:B042`. Solaar's configuration includes
+its model and unit ID; another mouse or connection may need its own settings
+entry. Preserve Solaar's other settings when changing the gesture mapping.
+
+The haptic thumb panel (`Haptic`, control ID `0x01a0` / `416`) uses Solaar's
+`Mouse Gestures` diversion. Click without moving toggles Niri overview. Hold,
+move left/right, and release to focus the adjacent column; move up/down and
+release to focus the adjacent workspace. Rules execute `niri msg action`
+directly, so they also work with the minimal IntelliJ keyboard profile.
+The separate `Mouse Gesture Button`, back/forward buttons, middle click,
+SmartShift button, and both wheels retain their existing behavior. The current
+settings retain 1000 DPI, SmartShift threshold 12, ratchet torque 75, and haptic
+level 60. The horizontal wheel scrolls normally; existing `Mod+WheelScrollLeft`
+and `Mod+WheelScrollRight` bindings navigate columns in the full keybind profile.
+
+Verify with `solaar show`, the Solaar rule parser, and `niri validate`. Hardware
+gesture recognition still needs a physical click/hold/move/release check; a
+synthetic rule test alone does not verify physical recognition. Open `solaar`
+to adjust settings in its GUI. After changing `rules.yaml`, restart Solaar to
+load the rules; it must inherit the running Niri session's `NIRI_SOCKET`.
+
 ### Validation
 
 After changing `~/.config/niri/cfg/keybinds.kdl` or any included niri

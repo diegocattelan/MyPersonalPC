@@ -4,7 +4,7 @@ Tasto / gruppo                          Azione / nota
 [Modalita IntelliJ]
 Mod+Alt+I                               entra/esce modo IntelliJ
 Modo IntelliJ                           solo help e toggle restano
-Mod+Backslash                           help anche in mod. minimale
+Mod+Backslash / Mod+Grave               help IT/US anche minimale
 
 [Linee guida]
 Mod                                     navigazione e azioni base
@@ -48,19 +48,28 @@ Mod+Alt+Left / Right                    larghezza colonna giu/su
 Mod+Alt+K / J                           altezza finestra su/giu
 Mod+Shift+V                             focus floating/tiling
 
+[Mouse Logitech MX Master 4]
+Pannello pollice: clic                  panoramica Niri
+Pollice premuto + sinistra/destra       cambia colonna al rilascio
+Pollice premuto + su/giu                cambia workspace al rilascio
+Rotella laterale                        scorrimento orizzontale
+Mod + rotella laterale                  cambia colonna
+Avanti / indietro                       navigazione nelle app
+Solaar                                 DPI, SmartShift e feedback aptico
+Gesti mouse                            attivi anche in modo IntelliJ
+
 [Apps / shell]
 Mod+A                                   Application Launcher
 Mod+T                                   Terminal
 Mod+S                                   Settings
 Mod+M                                   System Monitor
 Mod+N                                   Notification Center
-Mod+Shift+N                             Notepad / note card
 Mod+V                                   Clipboard Manager
 Mod+B                                   Browser
 Mod+E                                   File Manager
 Mod+Alt+L                               Lock Screen
 Mod+Alt+P                               Power Menu
-Mod+Backslash                           Keybinds Summary
+Mod+Backslash / Mod+Grave               Keybinds Summary (IT / US)
 
 [Sessione / Sistema]
 Mod+Alt+I                               Toggle modo IntelliJ
@@ -86,10 +95,11 @@ Alt+A                                   prossima finestra stessa app
 Alt+Shift+A                             finestra precedente stessa app
 
 [Screenshot]
-Print / XF86Launch1                     screenshot
-Ctrl+Print / Ctrl+XF86Launch1           screenshot schermo
-Alt+Print / Alt+XF86Launch1             screenshot finestra
+Print / XF86Launch1                     area -> Satty
+Ctrl+Print / Ctrl+XF86Launch1           schermo attivo -> Satty
+Alt+Print / Alt+XF86Launch1             finestra nativa Niri
 
 [Non replicati senza DMS]
 Mod+Alt+N                               Rename Workspace DMS
 Mod+Shift+W                             Create window rule DMS
+Mod+Shift+N                             Notepad plugin Noctalia v4
