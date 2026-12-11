@@ -79,6 +79,51 @@ do not override it from Bash startup files or start a separate `ssh-agent`.
 Changes to `environment.d` reach niri and the apps it spawns only after a new
 login. Verify with `echo $SSH_AUTH_SOCK` and `ssh-add -l`.
 
+## CachyOS Package Updates and Recovery
+
+On 2026-12-11, pacman updates failed with `no servers configured for repository`.
+`/etc/pacman.conf` had been replaced with the generic Arch configuration, removing
+the CachyOS repositories and disabling multilib; every server in
+`/etc/pacman.d/mirrorlist` was commented out. The package database was intact.
+The configuration and all four mirror lists were recovered from root snapshot
+388, taken before those changes. The restored configuration retains required,
+trusted package signatures for every repository, including `cachyos`.
+
+This laptop uses the x86-64-v3 repositories. Keep these before the Arch
+repositories in `/etc/pacman.conf`:
+
+```text
+cachyos-v3
+cachyos-extra-v3
+cachyos-core-v3
+cachyos
+core
+extra
+multilib
+```
+
+The three v3 repositories include `/etc/pacman.d/cachyos-v3-mirrorlist`;
+`cachyos` includes `/etc/pacman.d/cachyos-mirrorlist`; the Arch repositories
+include `/etc/pacman.d/mirrorlist`. Keep active `Server` lines in each list.
+When reviewing `.pacnew` files, merge relevant changes instead of replacing
+the whole configuration or ranked mirror lists with package defaults.
+
+A checked recovery copy of `/etc/pacman.conf` and the four mirror lists is
+managed by chezmoi under `~/.config/cachyos/recovery/`, with restore instructions
+in its `README.md`. These are recovery references for this laptop, not files
+automatically installed under `/etc` by `chezmoi apply`. Do not apply this v3
+configuration to macOS or machines with a different repository/CPU setup.
+Mirror rankings can change; refresh the reference only after verifying a new
+configuration. The incident backups and snapshot originals remain local at
+`~/.local/share/cachyos-repair/20261211/` and are not managed by chezmoi.
+
+Verify configuration and database integrity with `pacman-conf --repo-list`,
+`pacman-conf --repo core Server`, and `pacman -Dk`, then run `sudo pacman -Syu`
+for the complete update. During this repair, one synchronization briefly paired
+`cachyos-extra-v3.db` with an outdated signature; a subsequent synchronization
+resolved it. The resulting signature was verified, and the full package update
+completed. Do not disable signature checking to work around a mirror sync race.
+
 ## Codex MCP Servers
 
 Codex MCP server configuration is managed in:

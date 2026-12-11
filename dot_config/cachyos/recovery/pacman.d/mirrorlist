@@ -1,0 +1,304 @@
+# STARTED AT: 2026-12-09 08:57:53.828226077 +01:00
+# VERSION: 0.35.0
+# ARGS: rate-mirrors --save /tmp/tmp.CFBiiWVF6M arch
+# FETCHED MIRRORS: 1194
+# PROTOCOL FILTER: 716 -> 289 mirrors
+# MIRRORS LEFT AFTER FILTERING: 289
+# STAGE 1: PROBING 58 COUNTRIES...
+# [AR] SpeedTestResult { speed: 21.4 MB/s; elapsed: 414ms; connection_time: 109ms }
+# [AL] SpeedTestResult { speed: 2.2 MB/s; elapsed: 1.00s; connection_time: 158ms }
+# [DK] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 165ms }
+# [DE] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 170ms }
+# [BE] SpeedTestResult { speed: 2.1 MB/s; elapsed: 1.00s; connection_time: 180ms }
+# [CH] SpeedTestResult { speed: 1.6 MB/s; elapsed: 1.00s; connection_time: 213ms }
+# [CZ] SpeedTestResult { speed: 204.6 KB/s; elapsed: 1.00s; connection_time: 234ms }
+# [AT] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 271ms }
+# [AE] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 416ms }
+# [CA] SpeedTestResult { speed: 3.3 MB/s; elapsed: 1.00s; connection_time: 426ms }
+# [BG] SpeedTestResult { speed: 327.1 KB/s; elapsed: 1.00s; connection_time: 565ms }
+# [EE] SpeedTestResult { speed: 8.5 MB/s; elapsed: 735ms; connection_time: 323ms }
+# [IT] FAILED TO FETCH (HTTP 429) https://it.mirrors.cicku.me/archlinux/extra/os/x86_64/extra.files
+# [CL] SpeedTestResult { speed: 96.0 KB/s; elapsed: 1.00s; connection_time: 815ms }
+# [ES] SpeedTestResult { speed: 8.5 MB/s; elapsed: 576ms; connection_time: 168ms }
+# [FI] SpeedTestResult { speed: 5.1 MB/s; elapsed: 519ms; connection_time: 221ms }
+# [BR] SpeedTestResult { speed: 310.6 KB/s; elapsed: 1.00s; connection_time: 945ms }
+# [BD] TOO FEW BYTES LOADED https://mirror.xeonbd.com/archlinux/
+# [HU] SpeedTestResult { speed: 5.9 MB/s; elapsed: 1.00s; connection_time: 271ms }
+# [IL] SpeedTestResult { speed: 1.1 MB/s; elapsed: 1.00s; connection_time: 458ms }
+# [MA] SpeedTestResult { speed: 4.4 MB/s; elapsed: 413ms; connection_time: 189ms }
+# [FR] SpeedTestResult { speed: 4.0 MB/s; elapsed: 1.00s; connection_time: 147ms }
+# [IN] SpeedTestResult { speed: 785.9 KB/s; elapsed: 1.00s; connection_time: 561ms }
+# [IR] SpeedTestResult { speed: 9.1 MB/s; elapsed: 1.00s; connection_time: 683ms }
+# [CN] SpeedTestResult { speed: 81.6 KB/s; elapsed: 1.00s; connection_time: 1.96s }
+# [HK] SpeedTestResult { speed: 171.8 KB/s; elapsed: 1.00s; connection_time: 972ms }
+# [MD] SpeedTestResult { speed: 5.1 MB/s; elapsed: 1.00s; connection_time: 207ms }
+# [LT] SpeedTestResult { speed: 2.7 MB/s; elapsed: 1.00s; connection_time: 283ms }
+# [KZ] SpeedTestResult { speed: 1.6 MB/s; elapsed: 1.00s; connection_time: 673ms }
+# [KR] SpeedTestResult { speed: 214.8 KB/s; elapsed: 1.00s; connection_time: 723ms }
+# [LU] SpeedTestResult { speed: 2.1 MB/s; elapsed: 1.00s; connection_time: 770ms }
+# [AU] SpeedTestResult { speed: 162.1 KB/s; elapsed: 1.00s; connection_time: 2.70s }
+# [KE] SpeedTestResult { speed: 433.9 KB/s; elapsed: 1.00s; connection_time: 1.24s }
+# [NL] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 232ms }
+# [MX] SpeedTestResult { speed: 933.9 KB/s; elapsed: 1.00s; connection_time: 466ms }
+# [PT] SpeedTestResult { speed: 9.9 MB/s; elapsed: 735ms; connection_time: 164ms }
+# [NO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 366ms }
+# [SE] SpeedTestResult { speed: 25.1 MB/s; elapsed: 410ms; connection_time: 79ms }
+# [MY] SpeedTestResult { speed: 3.9 MB/s; elapsed: 1.00s; connection_time: 596ms }
+# [PL] SpeedTestResult { speed: 7.2 MB/s; elapsed: 1.00s; connection_time: 361ms }
+# [NP] SpeedTestResult { speed: 384.8 KB/s; elapsed: 1.00s; connection_time: 580ms }
+# [JP] SpeedTestResult { speed: 143.9 KB/s; elapsed: 1.00s; connection_time: 2.04s }
+# [SK] SpeedTestResult { speed: 9.5 MB/s; elapsed: 369ms; connection_time: 238ms }
+# [RU] SpeedTestResult { speed: 6.3 MB/s; elapsed: 965ms; connection_time: 435ms }
+# [RO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 315ms }
+# [LV] SpeedTestResult { speed: 4.9 MB/s; elapsed: 577ms; connection_time: 983ms }
+# [NZ] SpeedTestResult { speed: 102.1 KB/s; elapsed: 1.00s; connection_time: 972ms }
+# [US] SpeedTestResult { speed: 27.4 MB/s; elapsed: 440ms; connection_time: 101ms }
+# [SI] SpeedTestResult { speed: 8.0 MB/s; elapsed: 1.00s; connection_time: 256ms }
+# [TR] SpeedTestResult { speed: 5.2 MB/s; elapsed: 776ms; connection_time: 250ms }
+# [SA] SpeedTestResult { speed: 769.9 KB/s; elapsed: 1.00s; connection_time: 590ms }
+# [UA] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 247ms }
+# [SG] SpeedTestResult { speed: 139.1 KB/s; elapsed: 1.00s; connection_time: 831ms }
+# [TH] TOO FEW BYTES LOADED https://mirror.cyberbits.asia/archlinux/
+# [UK] SpeedTestResult { speed: 641.3 KB/s; elapsed: 1.00s; connection_time: 875ms }
+# [VN] SpeedTestResult { speed: 147.3 KB/s; elapsed: 1.00s; connection_time: 870ms }
+# [AR] SpeedTestResult { speed: 114.8 KB/s; elapsed: 1.00s; connection_time: 802ms }
+# [US] SpeedTestResult { speed: 482.8 KB/s; elapsed: 1.00s; connection_time: 453ms }
+# [KR] SpeedTestResult { speed: 294.2 KB/s; elapsed: 1.00s; connection_time: 1.21s }
+# [ZA] SpeedTestResult { speed: 286.5 KB/s; elapsed: 1.00s; connection_time: 1.76s }
+# [TW] SpeedTestResult { speed: 302.5 KB/s; elapsed: 1.00s; connection_time: 2.31s }
+# [TH] TOO FEW BYTES LOADED https://mirror.kku.ac.th/archlinux/
+# [SE] FAILED TO CONNECT TO https://ftp.myrveln.se/pub/linux/archlinux/extra/os/x86_64/extra.files
+# STAGE 1: 55/58 COUNTRIES SUCCEEDED
+#
+# STAGE 2: DEEPENING PT, FR, DK + NEIGHBORS: UK, DE, ES, NL, SE, PL, CH, AT, CZ, FI, SI, NO
+# [FR] SpeedTestResult { speed: 12.4 MB/s; elapsed: 347ms; connection_time: 131ms }
+# [NL] SpeedTestResult { speed: 6.0 MB/s; elapsed: 371ms; connection_time: 183ms }
+# [ES] SpeedTestResult { speed: 4.8 MB/s; elapsed: 639ms; connection_time: 192ms }
+# [DK] SpeedTestResult { speed: 9.9 MB/s; elapsed: 812ms; connection_time: 185ms }
+# [DE] SpeedTestResult { speed: 3.5 MB/s; elapsed: 1.00s; connection_time: 138ms }
+# [FR] SpeedTestResult { speed: 4.9 MB/s; elapsed: 1.00s; connection_time: 154ms }
+# [DE] SpeedTestResult { speed: 2.0 MB/s; elapsed: 1.00s; connection_time: 158ms }
+# [DE] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 159ms }
+# [NL] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 206ms }
+# [FR] SpeedTestResult { speed: 1.1 MB/s; elapsed: 1.00s; connection_time: 214ms }
+# [UK] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 229ms }
+# [UK] SpeedTestResult { speed: 941.4 KB/s; elapsed: 1.00s; connection_time: 330ms }
+# [NL] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 337ms }
+# [ES] SpeedTestResult { speed: 3.6 MB/s; elapsed: 1.00s; connection_time: 589ms }
+# [UK] SpeedTestResult { speed: 490.8 KB/s; elapsed: 1.00s; connection_time: 599ms }
+# [SE] SpeedTestResult { speed: 13.2 MB/s; elapsed: 925ms; connection_time: 238ms }
+# [SE] SpeedTestResult { speed: 1.3 MB/s; elapsed: 1.00s; connection_time: 269ms }
+# [AT] SpeedTestResult { speed: 8.5 MB/s; elapsed: 582ms; connection_time: 186ms }
+# [PT] SpeedTestResult { speed: 3.2 MB/s; elapsed: 1.00s; connection_time: 1.06s }
+# [CZ] SpeedTestResult { speed: 7.3 MB/s; elapsed: 796ms; connection_time: 191ms }
+# [SE] SpeedTestResult { speed: 10.6 MB/s; elapsed: 773ms; connection_time: 611ms }
+# [PL] SpeedTestResult { speed: 3.3 MB/s; elapsed: 1.00s; connection_time: 242ms }
+# [CH] SpeedTestResult { speed: 695.6 KB/s; elapsed: 1.00s; connection_time: 164ms }
+# [CZ] SpeedTestResult { speed: 1.4 MB/s; elapsed: 1.00s; connection_time: 192ms }
+# [FI] SpeedTestResult { speed: 327.6 KB/s; elapsed: 1.00s; connection_time: 295ms }
+# [PL] SpeedTestResult { speed: 982.5 KB/s; elapsed: 1.00s; connection_time: 501ms }
+# [PL] SpeedTestResult { speed: 2.8 MB/s; elapsed: 1.00s; connection_time: 576ms }
+# [FI] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 502ms }
+# [FI] SpeedTestResult { speed: 932.8 KB/s; elapsed: 1.00s; connection_time: 415ms }
+# [NO] SpeedTestResult { speed: 965.0 KB/s; elapsed: 1.00s; connection_time: 262ms }
+# [NO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 383ms }
+# [SI] FAILED TO CONNECT TO https://www.sooftware.com/mirrors/Arch-Linux/extra/os/x86_64/extra.files
+#
+# TESTING UNLABELED MIRRORS
+# SpeedTestResult { speed: 13.0 MB/s; elapsed: 1.00s; connection_time: 298ms }
+# SpeedTestResult { speed: 573.4 KB/s; elapsed: 1.00s; connection_time: 387ms }
+# SpeedTestResult { speed: 555.6 KB/s; elapsed: 1.00s; connection_time: 608ms }
+# TOO FEW BYTES LOADED https://ftpmirror.infania.net/mirror/archlinux/
+#
+# RE-TESTING TOP MIRRORS
+# [US] SpeedTestResult { speed: 30.7 MB/s; elapsed: 1.00s; connection_time: 197ms }
+# [SE] SpeedTestResult { speed: 49.8 MB/s; elapsed: 1.00s; connection_time: 74ms }
+# [AR] SpeedTestResult { speed: 53.8 MB/s; elapsed: 976ms; connection_time: 103ms }
+# [SE] SpeedTestResult { speed: 22.5 MB/s; elapsed: 762ms; connection_time: 215ms }
+# SpeedTestResult { speed: 6.4 MB/s; elapsed: 1.00s; connection_time: 84ms }
+# ==== RESULTS ====
+#   1. [AR] SpeedTestResult { speed: 53.8 MB/s; elapsed: 976ms; connection_time: 103ms } -> https://arch.s-levi.com/archlinux/
+#   2. [SE] SpeedTestResult { speed: 49.8 MB/s; elapsed: 1.00s; connection_time: 74ms } -> https://mirror.osbeck.com/archlinux/
+#   3. [US] SpeedTestResult { speed: 30.7 MB/s; elapsed: 1.00s; connection_time: 197ms } -> https://mirrors.logal.dev/archlinux/
+#   4. [SE] SpeedTestResult { speed: 22.5 MB/s; elapsed: 762ms; connection_time: 215ms } -> https://mirror.accum.se/mirror/archlinux/
+#   5. [FR] SpeedTestResult { speed: 12.4 MB/s; elapsed: 347ms; connection_time: 131ms } -> https://mirror.trap.moe/archlinux/
+#   6. [SE] SpeedTestResult { speed: 10.6 MB/s; elapsed: 773ms; connection_time: 611ms } -> https://mirror.retropc.se/archlinux/
+#   7. [PT] SpeedTestResult { speed: 9.9 MB/s; elapsed: 735ms; connection_time: 164ms } -> https://ftp.rnl.tecnico.ulisboa.pt/pub/archlinux/
+#   8. [DK] SpeedTestResult { speed: 9.9 MB/s; elapsed: 812ms; connection_time: 185ms } -> https://mirrors.dotsrc.org/archlinux/
+#   9. [SK] SpeedTestResult { speed: 9.5 MB/s; elapsed: 369ms; connection_time: 238ms } -> https://ftp.energotel.sk/pub/linux/arch/
+#  10. [IR] SpeedTestResult { speed: 9.1 MB/s; elapsed: 1.00s; connection_time: 683ms } -> https://mirror.famaserver.com/archlinux/
+#  11. [EE] SpeedTestResult { speed: 8.5 MB/s; elapsed: 735ms; connection_time: 323ms } -> https://mirrors.xtom.ee/archlinux/
+#  12. [AT] SpeedTestResult { speed: 8.5 MB/s; elapsed: 582ms; connection_time: 186ms } -> https://at.arch.mirror.kescher.at/
+#  13. [ES] SpeedTestResult { speed: 8.5 MB/s; elapsed: 576ms; connection_time: 168ms } -> https://mirror.raiolanetworks.com/archlinux/
+#  14. [SI] SpeedTestResult { speed: 8.0 MB/s; elapsed: 1.00s; connection_time: 256ms } -> https://mirror.tux.si/arch/
+#  15. [CZ] SpeedTestResult { speed: 7.3 MB/s; elapsed: 796ms; connection_time: 191ms } -> https://gluttony.sin.cvut.cz/arch/
+#  16. [PL] SpeedTestResult { speed: 7.2 MB/s; elapsed: 1.00s; connection_time: 361ms } -> https://ftp.psnc.pl/linux/archlinux/
+#  17. SpeedTestResult { speed: 6.4 MB/s; elapsed: 1.00s; connection_time: 84ms } -> https://fastly.mirror.pkgbuild.com/
+#  18. [RU] SpeedTestResult { speed: 6.3 MB/s; elapsed: 965ms; connection_time: 435ms } -> https://repository.su/archlinux/
+#  19. [NL] SpeedTestResult { speed: 6.0 MB/s; elapsed: 371ms; connection_time: 183ms } -> https://mirrors.xtom.nl/archlinux/
+#  20. [HU] SpeedTestResult { speed: 5.9 MB/s; elapsed: 1.00s; connection_time: 271ms } -> https://hu.mirror.frigyes.dev/archlinux/
+#  21. [TR] SpeedTestResult { speed: 5.2 MB/s; elapsed: 776ms; connection_time: 250ms } -> https://mirror.verinomi.com/archlinux/
+#  22. [FI] SpeedTestResult { speed: 5.1 MB/s; elapsed: 519ms; connection_time: 221ms } -> https://arch.yhtez.xyz/
+#  23. [MD] SpeedTestResult { speed: 5.1 MB/s; elapsed: 1.00s; connection_time: 207ms } -> https://mirror.ihost.md/archlinux/
+#  24. [LV] SpeedTestResult { speed: 4.9 MB/s; elapsed: 577ms; connection_time: 983ms } -> https://ftp.linux.edu.lv/archlinux/
+#  25. [FR] SpeedTestResult { speed: 4.9 MB/s; elapsed: 1.00s; connection_time: 154ms } -> https://mirror.peeres-telecom.fr/archlinux/
+#  26. [ES] SpeedTestResult { speed: 4.8 MB/s; elapsed: 639ms; connection_time: 192ms } -> https://mirror.es.cdn-perfprod.com/archlinux/
+#  27. [MA] SpeedTestResult { speed: 4.4 MB/s; elapsed: 413ms; connection_time: 189ms } -> https://mirror.abderraziq.com/archlinux/
+#  28. [FR] SpeedTestResult { speed: 4.0 MB/s; elapsed: 1.00s; connection_time: 147ms } -> https://archlinux.mailtunnel.eu/
+#  29. [MY] SpeedTestResult { speed: 3.9 MB/s; elapsed: 1.00s; connection_time: 596ms } -> https://mirror.mrleong.net/archlinux/
+#  30. [ES] SpeedTestResult { speed: 3.6 MB/s; elapsed: 1.00s; connection_time: 589ms } -> https://ftp.rediris.es/mirror/archlinux/
+#  31. [DE] SpeedTestResult { speed: 3.5 MB/s; elapsed: 1.00s; connection_time: 138ms } -> https://arch.jensgutermuth.de/
+#  32. [CA] SpeedTestResult { speed: 3.3 MB/s; elapsed: 1.00s; connection_time: 426ms } -> https://mirror.franscorack.com/archlinux/
+#  33. [PL] SpeedTestResult { speed: 3.3 MB/s; elapsed: 1.00s; connection_time: 242ms } -> https://arch.midov.pl/arch/
+#  34. [PT] SpeedTestResult { speed: 3.2 MB/s; elapsed: 1.00s; connection_time: 1.06s } -> https://glua.ua.pt/pub/archlinux/
+#  35. [DK] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 165ms } -> https://mirror.group.one/archlinux/
+#  36. [NL] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 206ms } -> https://mirror.cj2.nl/archlinux/
+#  37. [DE] SpeedTestResult { speed: 3.0 MB/s; elapsed: 1.00s; connection_time: 159ms } -> https://mirror.lcarilla.de/archlinux/
+#  38. [PL] SpeedTestResult { speed: 2.8 MB/s; elapsed: 1.00s; connection_time: 576ms } -> https://mirror.juniorjpdj.pl/archlinux/
+#  39. [LT] SpeedTestResult { speed: 2.7 MB/s; elapsed: 1.00s; connection_time: 283ms } -> https://mirror.sinirlan.net/archlinux/
+#  40. [AL] SpeedTestResult { speed: 2.2 MB/s; elapsed: 1.00s; connection_time: 158ms } -> https://al.arch.niranjan.co/
+#  41. [LU] SpeedTestResult { speed: 2.1 MB/s; elapsed: 1.00s; connection_time: 770ms } -> https://mirror.lu.stratonexus.net/archlinux/
+#  42. [BE] SpeedTestResult { speed: 2.1 MB/s; elapsed: 1.00s; connection_time: 180ms } -> https://mirror.1ago.be/archlinux/
+#  43. [DE] SpeedTestResult { speed: 2.0 MB/s; elapsed: 1.00s; connection_time: 158ms } -> https://ftp.halifax.rwth-aachen.de/archlinux/
+#  44. [RO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 315ms } -> https://mirrors.pidginhost.com/arch/
+#  45. [NO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 383ms } -> https://mirror.archlinux.no/
+#  46. [NO] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 366ms } -> https://mirror.neuf.no/archlinux/
+#  47. [UA] SpeedTestResult { speed: 1.9 MB/s; elapsed: 1.00s; connection_time: 247ms } -> https://mirror.mirohost.net/archlinux/
+#  48. [CH] SpeedTestResult { speed: 1.6 MB/s; elapsed: 1.00s; connection_time: 213ms } -> https://theswissbay.ch/archlinux/
+#  49. [KZ] SpeedTestResult { speed: 1.6 MB/s; elapsed: 1.00s; connection_time: 673ms } -> https://mirror.ps.kz/archlinux/
+#  50. [AT] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 271ms } -> https://mirror.alwyzon.net/archlinux/
+#  51. [DE] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 170ms } -> https://arch.phinau.de/
+#  52. [UK] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 229ms } -> https://repo.c48.uk/arch/
+#  53. [AE] SpeedTestResult { speed: 1.5 MB/s; elapsed: 1.00s; connection_time: 416ms } -> https://mirror.hafeezh.com/archlinux/
+#  54. [CZ] SpeedTestResult { speed: 1.4 MB/s; elapsed: 1.00s; connection_time: 192ms } -> https://archlinux.nic.cz/archlinux/
+#  55. [SE] SpeedTestResult { speed: 1.3 MB/s; elapsed: 1.00s; connection_time: 269ms } -> https://mirror.tedwall.se/archlinux/
+#  56. [FR] SpeedTestResult { speed: 1.1 MB/s; elapsed: 1.00s; connection_time: 214ms } -> https://mirror.thekinrar.fr/archlinux/
+#  57. [IL] SpeedTestResult { speed: 1.1 MB/s; elapsed: 1.00s; connection_time: 458ms } -> https://archlinux.interhost.co.il/
+#  58. [NL] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 337ms } -> https://mirror.nyaa.vc/archlinux/
+#  59. [FI] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 502ms } -> https://mirror.srv.fail/archlinux/
+#  60. [NL] SpeedTestResult { speed: 1.0 MB/s; elapsed: 1.00s; connection_time: 232ms } -> https://ams.nl.mirrors.bjg.at/arch/
+#  61. [PL] SpeedTestResult { speed: 982.5 KB/s; elapsed: 1.00s; connection_time: 501ms } -> https://arch.sakamoto.pl/
+#  62. [NO] SpeedTestResult { speed: 965.0 KB/s; elapsed: 1.00s; connection_time: 262ms } -> https://no.mirror.cx/archlinux/
+#  63. [UK] SpeedTestResult { speed: 941.4 KB/s; elapsed: 1.00s; connection_time: 330ms } -> https://mirrors.melbourne.co.uk/archlinux/
+#  64. [MX] SpeedTestResult { speed: 933.9 KB/s; elapsed: 1.00s; connection_time: 466ms } -> https://arch.jsc.mx/
+#  65. [FI] SpeedTestResult { speed: 932.8 KB/s; elapsed: 1.00s; connection_time: 415ms } -> https://archlinux.doridian.net/
+#  66. [IN] SpeedTestResult { speed: 785.9 KB/s; elapsed: 1.00s; connection_time: 561ms } -> https://archlinux.kushwanthreddy.com/
+#  67. [SA] SpeedTestResult { speed: 769.9 KB/s; elapsed: 1.00s; connection_time: 590ms } -> https://mirror.maeen.sa/arch-mirror/
+#  68. [CH] SpeedTestResult { speed: 695.6 KB/s; elapsed: 1.00s; connection_time: 164ms } -> https://mirror.init7.net/archlinux/
+#  69. [UK] SpeedTestResult { speed: 641.3 KB/s; elapsed: 1.00s; connection_time: 875ms } -> https://archlinux.uk.mirror.allworldit.com/archlinux/
+#  70. SpeedTestResult { speed: 573.4 KB/s; elapsed: 1.00s; connection_time: 387ms } -> https://geo.mirror.pkgbuild.com/
+#  71. SpeedTestResult { speed: 555.6 KB/s; elapsed: 1.00s; connection_time: 608ms } -> https://mirrors.teamcloud.am/archlinux/
+#  72. [UK] SpeedTestResult { speed: 490.8 KB/s; elapsed: 1.00s; connection_time: 599ms } -> https://mirror.marcusn.net/archlinux/
+#  73. [US] SpeedTestResult { speed: 482.8 KB/s; elapsed: 1.00s; connection_time: 453ms } -> https://mirror.givebytes.net/archlinux/
+#  74. [KE] SpeedTestResult { speed: 433.9 KB/s; elapsed: 1.00s; connection_time: 1.24s } -> https://archlinux.mirror.liquidtelecom.com/
+#  75. [NP] SpeedTestResult { speed: 384.8 KB/s; elapsed: 1.00s; connection_time: 580ms } -> https://mirrors.nepalicloud.com/archlinux/
+#  76. [FI] SpeedTestResult { speed: 327.6 KB/s; elapsed: 1.00s; connection_time: 295ms } -> https://mirror.wuki.li/archlinux/
+#  77. [BG] SpeedTestResult { speed: 327.1 KB/s; elapsed: 1.00s; connection_time: 565ms } -> https://mirrors.uni-plovdiv.net/archlinux/
+#  78. [BR] SpeedTestResult { speed: 310.6 KB/s; elapsed: 1.00s; connection_time: 945ms } -> https://mirror.ufscar.br/archlinux/
+#  79. [TW] SpeedTestResult { speed: 302.5 KB/s; elapsed: 1.00s; connection_time: 2.31s } -> https://mirror.archlinux.tw/ArchLinux/
+#  80. [KR] SpeedTestResult { speed: 294.2 KB/s; elapsed: 1.00s; connection_time: 1.21s } -> https://mirror.funami.tech/arch/
+#  81. [ZA] SpeedTestResult { speed: 286.5 KB/s; elapsed: 1.00s; connection_time: 1.76s } -> https://archlinux.za.mirror.allworldit.com/archlinux/
+#  82. [KR] SpeedTestResult { speed: 214.8 KB/s; elapsed: 1.00s; connection_time: 723ms } -> https://mirror.keiminem.com/archlinux/
+#  83. [CZ] SpeedTestResult { speed: 204.6 KB/s; elapsed: 1.00s; connection_time: 234ms } -> https://ftp.sh.cvut.cz/arch/
+#  84. [HK] SpeedTestResult { speed: 171.8 KB/s; elapsed: 1.00s; connection_time: 972ms } -> https://mirror.xtom.com.hk/archlinux/
+#  85. [AU] SpeedTestResult { speed: 162.1 KB/s; elapsed: 1.00s; connection_time: 2.70s } -> https://mirror.aarnet.edu.au/pub/archlinux/
+#  86. [VN] SpeedTestResult { speed: 147.3 KB/s; elapsed: 1.00s; connection_time: 870ms } -> https://mirrors.huongnguyen.dev/arch/
+#  87. [JP] SpeedTestResult { speed: 143.9 KB/s; elapsed: 1.00s; connection_time: 2.04s } -> https://www.miraa.jp/archlinux/
+#  88. [SG] SpeedTestResult { speed: 139.1 KB/s; elapsed: 1.00s; connection_time: 831ms } -> https://mirror.sg.cdn-perfprod.com/archlinux/
+#  89. [AR] SpeedTestResult { speed: 114.8 KB/s; elapsed: 1.00s; connection_time: 802ms } -> https://archlinux.juancho.com.ar/
+#  90. [NZ] SpeedTestResult { speed: 102.1 KB/s; elapsed: 1.00s; connection_time: 972ms } -> https://mirror.fsmg.org.nz/archlinux/
+#  91. [CL] SpeedTestResult { speed: 96.0 KB/s; elapsed: 1.00s; connection_time: 815ms } -> https://mirror.anquan.cl/archlinux/
+#  92. [CN] SpeedTestResult { speed: 81.6 KB/s; elapsed: 1.00s; connection_time: 1.96s } -> https://mirrors.jlu.edu.cn/archlinux/
+# FINISHED AT: 2026-12-09 08:58:14.048179132 +01:00 (20.22s)
+Server = https://arch.s-levi.com/archlinux/$repo/os/$arch
+Server = https://mirror.osbeck.com/archlinux/$repo/os/$arch
+Server = https://mirrors.logal.dev/archlinux/$repo/os/$arch
+Server = https://mirror.accum.se/mirror/archlinux/$repo/os/$arch
+Server = https://mirror.trap.moe/archlinux/$repo/os/$arch
+Server = https://mirror.retropc.se/archlinux/$repo/os/$arch
+Server = https://ftp.rnl.tecnico.ulisboa.pt/pub/archlinux/$repo/os/$arch
+Server = https://mirrors.dotsrc.org/archlinux/$repo/os/$arch
+Server = https://ftp.energotel.sk/pub/linux/arch/$repo/os/$arch
+Server = https://mirror.famaserver.com/archlinux/$repo/os/$arch
+Server = https://mirrors.xtom.ee/archlinux/$repo/os/$arch
+Server = https://at.arch.mirror.kescher.at/$repo/os/$arch
+Server = https://mirror.raiolanetworks.com/archlinux/$repo/os/$arch
+Server = https://mirror.tux.si/arch/$repo/os/$arch
+Server = https://gluttony.sin.cvut.cz/arch/$repo/os/$arch
+Server = https://ftp.psnc.pl/linux/archlinux/$repo/os/$arch
+Server = https://fastly.mirror.pkgbuild.com/$repo/os/$arch
+Server = https://repository.su/archlinux/$repo/os/$arch
+Server = https://mirrors.xtom.nl/archlinux/$repo/os/$arch
+Server = https://hu.mirror.frigyes.dev/archlinux/$repo/os/$arch
+Server = https://mirror.verinomi.com/archlinux/$repo/os/$arch
+Server = https://arch.yhtez.xyz/$repo/os/$arch
+Server = https://mirror.ihost.md/archlinux/$repo/os/$arch
+Server = https://ftp.linux.edu.lv/archlinux/$repo/os/$arch
+Server = https://mirror.peeres-telecom.fr/archlinux/$repo/os/$arch
+Server = https://mirror.es.cdn-perfprod.com/archlinux/$repo/os/$arch
+Server = https://mirror.abderraziq.com/archlinux/$repo/os/$arch
+Server = https://archlinux.mailtunnel.eu/$repo/os/$arch
+Server = https://mirror.mrleong.net/archlinux/$repo/os/$arch
+Server = https://ftp.rediris.es/mirror/archlinux/$repo/os/$arch
+Server = https://arch.jensgutermuth.de/$repo/os/$arch
+Server = https://mirror.franscorack.com/archlinux/$repo/os/$arch
+Server = https://arch.midov.pl/arch/$repo/os/$arch
+Server = https://glua.ua.pt/pub/archlinux/$repo/os/$arch
+Server = https://mirror.group.one/archlinux/$repo/os/$arch
+Server = https://mirror.cj2.nl/archlinux/$repo/os/$arch
+Server = https://mirror.lcarilla.de/archlinux/$repo/os/$arch
+Server = https://mirror.juniorjpdj.pl/archlinux/$repo/os/$arch
+Server = https://mirror.sinirlan.net/archlinux/$repo/os/$arch
+Server = https://al.arch.niranjan.co/$repo/os/$arch
+Server = https://mirror.lu.stratonexus.net/archlinux/$repo/os/$arch
+Server = https://mirror.1ago.be/archlinux/$repo/os/$arch
+Server = https://ftp.halifax.rwth-aachen.de/archlinux/$repo/os/$arch
+Server = https://mirrors.pidginhost.com/arch/$repo/os/$arch
+Server = https://mirror.archlinux.no/$repo/os/$arch
+Server = https://mirror.neuf.no/archlinux/$repo/os/$arch
+Server = https://mirror.mirohost.net/archlinux/$repo/os/$arch
+Server = https://theswissbay.ch/archlinux/$repo/os/$arch
+Server = https://mirror.ps.kz/archlinux/$repo/os/$arch
+Server = https://mirror.alwyzon.net/archlinux/$repo/os/$arch
+Server = https://arch.phinau.de/$repo/os/$arch
+Server = https://repo.c48.uk/arch/$repo/os/$arch
+Server = https://mirror.hafeezh.com/archlinux/$repo/os/$arch
+Server = https://archlinux.nic.cz/archlinux/$repo/os/$arch
+Server = https://mirror.tedwall.se/archlinux/$repo/os/$arch
+Server = https://mirror.thekinrar.fr/archlinux/$repo/os/$arch
+Server = https://archlinux.interhost.co.il/$repo/os/$arch
+Server = https://mirror.nyaa.vc/archlinux/$repo/os/$arch
+Server = https://mirror.srv.fail/archlinux/$repo/os/$arch
+Server = https://ams.nl.mirrors.bjg.at/arch/$repo/os/$arch
+Server = https://arch.sakamoto.pl/$repo/os/$arch
+Server = https://no.mirror.cx/archlinux/$repo/os/$arch
+Server = https://mirrors.melbourne.co.uk/archlinux/$repo/os/$arch
+Server = https://arch.jsc.mx/$repo/os/$arch
+Server = https://archlinux.doridian.net/$repo/os/$arch
+Server = https://archlinux.kushwanthreddy.com/$repo/os/$arch
+Server = https://mirror.maeen.sa/arch-mirror/$repo/os/$arch
+Server = https://mirror.init7.net/archlinux/$repo/os/$arch
+Server = https://archlinux.uk.mirror.allworldit.com/archlinux/$repo/os/$arch
+Server = https://geo.mirror.pkgbuild.com/$repo/os/$arch
+Server = https://mirrors.teamcloud.am/archlinux/$repo/os/$arch
+Server = https://mirror.marcusn.net/archlinux/$repo/os/$arch
+Server = https://mirror.givebytes.net/archlinux/$repo/os/$arch
+Server = https://archlinux.mirror.liquidtelecom.com/$repo/os/$arch
+Server = https://mirrors.nepalicloud.com/archlinux/$repo/os/$arch
+Server = https://mirror.wuki.li/archlinux/$repo/os/$arch
+Server = https://mirrors.uni-plovdiv.net/archlinux/$repo/os/$arch
+Server = https://mirror.ufscar.br/archlinux/$repo/os/$arch
+Server = https://mirror.archlinux.tw/ArchLinux/$repo/os/$arch
+Server = https://mirror.funami.tech/arch/$repo/os/$arch
+Server = https://archlinux.za.mirror.allworldit.com/archlinux/$repo/os/$arch
+Server = https://mirror.keiminem.com/archlinux/$repo/os/$arch
+Server = https://ftp.sh.cvut.cz/arch/$repo/os/$arch
+Server = https://mirror.xtom.com.hk/archlinux/$repo/os/$arch
+Server = https://mirror.aarnet.edu.au/pub/archlinux/$repo/os/$arch
+Server = https://mirrors.huongnguyen.dev/arch/$repo/os/$arch
+Server = https://www.miraa.jp/archlinux/$repo/os/$arch
+Server = https://mirror.sg.cdn-perfprod.com/archlinux/$repo/os/$arch
+Server = https://archlinux.juancho.com.ar/$repo/os/$arch
+Server = https://mirror.fsmg.org.nz/archlinux/$repo/os/$arch
+Server = https://mirror.anquan.cl/archlinux/$repo/os/$arch
+Server = https://mirrors.jlu.edu.cn/archlinux/$repo/os/$arch
