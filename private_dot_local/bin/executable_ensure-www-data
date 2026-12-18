@@ -1,0 +1,64 @@
+#!/bin/sh
+set -eu
+PATH=/usr/bin:/bin
+export PATH
+
+fail() {
+    printf '%s\n' "$*" >&2
+    exit 1
+}
+
+ensure_www_data_linux() {
+    if ! grep -qx 'ID=cachyos' /etc/os-release; then
+        printf '%s\n' 'Skipping www-data setup outside CachyOS.'
+        return
+    fi
+
+    [ "$(getent passwd 33 | cut -d: -f1,3,4)" = http:33:33 ] &&
+        [ "$(getent group 33 | cut -d: -f1,3)" = http:33 ] ||
+        fail 'Expected http:http as the primary names for 33:33.'
+
+    user_entry=$(getent passwd www-data) || [ "$?" -eq 2 ] || fail 'User lookup failed.'
+    group_entry=$(getent group www-data) || [ "$?" -eq 2 ] || fail 'Group lookup failed.'
+    if [ -n "$user_entry" ]; then
+        [ "$(printf '%s\n' "$user_entry" | cut -d: -f3,4,7)" = 33:33:/usr/bin/nologin ] ||
+            fail 'Existing www-data user conflicts with http. No changes made.'
+    fi
+    if [ -n "$group_entry" ]; then
+        [ "$(printf '%s\n' "$group_entry" | cut -d: -f3)" = 33 ] ||
+            fail 'Existing www-data group has a different GID. No changes made.'
+    fi
+
+    if [ -z "$group_entry" ] || [ -z "$user_entry" ]; then
+        [ "$(id -u)" -eq 0 ] || fail 'Run sudo ~/.local/bin/ensure-www-data to create missing entries.'
+        if [ -z "$group_entry" ]; then
+            groupadd --system --non-unique --gid 33 www-data
+        fi
+        if [ -z "$user_entry" ]; then
+            useradd --system --non-unique --uid 33 --gid www-data --no-create-home \
+                --home-dir /srv/http --shell /usr/bin/nologin --no-log-init www-data
+        fi
+    fi
+
+    [ "$(id -u www-data)" = 33 ] && [ "$(id -g www-data)" = 33 ] &&
+        [ "$(getent group www-data | cut -d: -f3)" = 33 ] &&
+        [ "$(getent passwd 33 | cut -d: -f1)" = http ] &&
+        [ "$(getent group 33 | cut -d: -f1)" = http ] ||
+        fail 'Unexpected www-data or http mapping after setup.'
+    if [ "$(id -u)" -eq 0 ]; then
+        test_dir=$(mktemp -d /tmp/www-data.XXXXXXXX)
+        trap 'rm -f "$test_dir/check" && rmdir "$test_dir"' EXIT
+        touch "$test_dir/check"
+        chown www-data:www-data "$test_dir/check"
+        [ "$(stat -c '%u:%g %U:%G' "$test_dir/check")" = '33:33 http:http' ] ||
+            fail 'Unexpected ownership after chown.'
+        passwd -S www-data | cut -d' ' -f1,2
+    fi
+    printf '%s\n' 'www-data:www-data -> 33:33 (http:http)'
+}
+
+case "$(uname -s)" in
+    Linux) ensure_www_data_linux ;;
+    Darwin) printf '%s\n' 'Skipping www-data setup on macOS.' ;;
+    *) printf '%s\n' 'Skipping www-data setup on this platform.' ;;
+esac

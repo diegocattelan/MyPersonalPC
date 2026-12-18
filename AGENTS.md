@@ -876,6 +876,22 @@ Chezmoi recompiles it into `~/.terminfo` through:
 
 Verify with `infocmp xterm-kitty` and `TERM=xterm-kitty tput colors`.
 
+## CachyOS www-data Compatibility
+
+Ubuntu scripts on this host can use `www-data:www-data` for ownership. The
+local system user and group share UID and GID 33 with Arch's `http:http`.
+The account has a locked password, `/usr/bin/nologin`, and the same home path
+as `http` (`/srv/http`). Both names grant the same file owner permissions.
+Keep `http` first so reverse lookups such as `stat -c '%U:%G'` return
+`http:http`. Compare numeric IDs in ownership checks. Avoid `userdel -r`
+because the home directory is shared.
+
+Chezmoi installs `~/.local/bin/ensure-www-data`. On a new CachyOS host, run
+`sudo ~/.local/bin/ensure-www-data` to create missing entries and test
+`chown www-data:www-data` on a temporary file. Running the helper without
+sudo checks the existing mapping. Keep system account databases out of
+chezmoi. Containers resolve account names in their own environment.
+
 ## Docker Engine Without Docker Desktop
 
 Docker Desktop was uninstalled on 2026-12-02. Keep the system Docker Engine
