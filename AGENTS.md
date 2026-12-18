@@ -124,6 +124,18 @@ for the complete update. During this repair, one synchronization briefly paired
 resolved it. The resulting signature was verified, and the full package update
 completed. Do not disable signature checking to work around a mirror sync race.
 
+## CachyOS Italian Locale
+
+This laptop uses `LANG=it_IT.UTF-8` in `/etc/locale.conf`. Keep the line
+`it_IT.UTF-8 UTF-8` enabled in `/etc/locale.gen` when merging package updates.
+On 2026-12-18 all entries were commented out and Bash warned about
+`LC_CTYPE` and `LC_COLLATE`. Re-enabling the Italian entry and running
+`sudo locale-gen` restored UTF-8. Preserve any other enabled locales.
+
+Verify with `locale -a` (look for `it_IT.utf8`) and
+`LC_ALL=it_IT.UTF-8 locale charmap` (expect `UTF-8`). Keep these system files
+under `/etc` and let Bash inherit the session locale.
+
 ## Codex MCP Servers
 
 Codex MCP server configuration is managed in:
