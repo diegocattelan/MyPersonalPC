@@ -937,6 +937,18 @@ The dangling `/usr/local/bin/compose-bridge` symlink was also removed.
 Verify with `docker context ls`, `docker info`, `docker compose version`,
 `docker buildx ls`, and `systemctl is-active docker.service`.
 
+### Docker and WireGuard route overlap
+
+On this laptop a Docker bridge and a NetworkManager WireGuard profile share
+an IPv4 subnet. A persistent host route in the VPN profile directs the affected
+HTTPS service through WireGuard while the VPN is up. Keep VPN profiles local.
+If the service changes address, compare `getent ahostsv4 "$host"` with
+`ip route get "$ip"` and test HTTPS with `curl --interface "$vpn" "https://$host/"`.
+After confirming the conflict, add the new host route with
+`nmcli connection modify "$profile" +ipv4.routes "$ip/32"` and run
+`nmcli device reapply "$vpn"`. Verify ordinary HTTPS and remove stale routes
+with `nmcli connection modify "$profile" -ipv4.routes "$old_ip/32"`, then reapply.
+
 ## Libvirt Windows VM / Docker Networking
 
 The Windows 11 libvirt VM is defined in the system libvirt instance, not the
