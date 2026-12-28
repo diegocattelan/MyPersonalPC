@@ -945,11 +945,19 @@ On 2026-12-28 the conflicting Compose bridge was recreated on
 Keep VPN profiles local. Verify with `ip route show root 172.18.0.0/16`,
 `ip route get "$ip"` and ordinary HTTPS while connected.
 
-The subnet belongs to the existing Docker network. Compose files and the
-daemon's default address pools are unchanged. Removing the network (including
-via `docker compose down`) or creating new networks can reintroduce the
-overlap. Check the subnet after recreation. Prefer `docker compose stop`
-when the network should survive. Preserve named volumes during maintenance.
+Docker Engine on this Linux host uses `/etc/docker/daemon.json` with
+`default-address-pools` set to base `10.200.0.0/16`, size 24. New automatic
+bridge allocations use /24 subnets. The default bridge moved to 10.200.1.0/24
+at restart. Existing user-defined networks keep their subnets. Compose can
+receive a different /24 after network recreation. Preserve named volumes.
+
+Chezmoi stores a reference in `~/.config/docker-engine/address-pools.json`.
+Merge the pool setting into the daemon configuration, preserving other keys,
+and validate with `dockerd --validate --config-file /etc/docker/daemon.json`.
+Before restarting Docker, coordinate downtime and check for ongoing jobs,
+including migrations and rollbacks inside running containers. Record active
+containers and restart those without automatic restart policies. Verify with
+`docker info --format '{{json .DefaultAddressPools}}'` and a temporary network.
 
 ## Libvirt Windows VM / Docker Networking
 
