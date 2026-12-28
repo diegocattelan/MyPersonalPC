@@ -939,15 +939,17 @@ Verify with `docker context ls`, `docker info`, `docker compose version`,
 
 ### Docker and WireGuard route overlap
 
-On this laptop a Docker bridge and a NetworkManager WireGuard profile share
-an IPv4 subnet. A persistent host route in the VPN profile directs the affected
-HTTPS service through WireGuard while the VPN is up. Keep VPN profiles local.
-If the service changes address, compare `getent ahostsv4 "$host"` with
-`ip route get "$ip"` and test HTTPS with `curl --interface "$vpn" "https://$host/"`.
-After confirming the conflict, add the new host route with
-`nmcli connection modify "$profile" +ipv4.routes "$ip/32"` and run
-`nmcli device reapply "$vpn"`. Verify ordinary HTTPS and remove stale routes
-with `nmcli connection modify "$profile" -ipv4.routes "$old_ip/32"`, then reapply.
+On 2026-12-28 the conflicting Compose bridge was recreated on
+`10.200.0.0/24` with gateway `10.200.0.1`. The VPN now handles the full
+`172.18.0.0/16` prefix and the temporary host route was removed.
+Keep VPN profiles local. Verify with `ip route show root 172.18.0.0/16`,
+`ip route get "$ip"` and ordinary HTTPS while connected.
+
+The subnet belongs to the existing Docker network. Compose files and the
+daemon's default address pools are unchanged. Removing the network (including
+via `docker compose down`) or creating new networks can reintroduce the
+overlap. Check the subnet after recreation. Prefer `docker compose stop`
+when the network should survive. Preserve named volumes during maintenance.
 
 ## Libvirt Windows VM / Docker Networking
 
